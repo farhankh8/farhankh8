@@ -1,42 +1,7 @@
 {
   "username": "farhankh8",
-  "fetched_at": "2026-12-12",
+  "fetched_at": "2026-12-13",
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1854,18 +1819,23 @@
     },
     {
       "date": "2026-12-12",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
       "count": 0,
       "level": 0
     }
   ],
   "stats": {
-    "total": 501,
-    "active_days": 132,
+    "total": 502,
+    "active_days": 133,
     "best_day": {
       "date": "2026-04-19",
       "count": 60
     },
-    "current_streak": 10,
+    "current_streak": 11,
     "longest_streak": 100,
     "monthly": {
       "2025-12": 18,
@@ -1880,7 +1850,7 @@
       "2026-09": 38,
       "2026-10": 31,
       "2026-11": 127,
-      "2026-12": 10
+      "2026-12": 11
     }
   }
 }
